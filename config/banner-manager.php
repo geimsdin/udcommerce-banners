@@ -73,5 +73,5 @@ return [
     | Middleware applied to admin routes.
     |
     */
-    'admin_middleware' => ['web', 'auth', \App\Http\Middleware\AdminMiddleware::class],
+    'admin_middleware' => ['web', 'auth'],
 ];
